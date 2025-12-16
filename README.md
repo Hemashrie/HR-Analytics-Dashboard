@@ -39,3 +39,9 @@ The dataset (`HR Data.xlsx`) contains employee details such as age, gender, depa
 ## Conclusion
 
 This dashboard helps HR teams understand workforce behavior and make informed strategic decisions using visual analytics.
+
+# Author
+
+Created by: Hema Shrie
+
+Email: rhemashrie156@gmail.com
